@@ -17,9 +17,9 @@ I'm passionate about hardware and software engineering, particularly computer ar
 ## Featured Project
 
 ### 8-bit CPU: Emulator → FPGA
-> A custom 8-bit ISA: 4 instruction formats, 8 registers, 4-bit flags. Documented design decisions, each justified against a fixed bit budget and three target programs (Fibonacci, factorial, bubble sort) rather than copied from an existing architecture. Implemented first as a C++ emulator, currently porting a subset to SystemVerilog for FPGA deployment.
+A custom 8-bit ISA: 4 instruction formats, 8 registers, 4-bit flags. Documented design decisions, each justified against a fixed bit budget and three target programs (Fibonacci, factorial, bubble sort) rather than copied from an existing architecture. Implemented first as a C++ emulator, currently porting a subset to SystemVerilog for FPGA deployment.
 
 [→ repo](https://github.com/Kekeli-Lumor/8bit-CPU)
 
 ## Connect
-[[LinkedIn](https://www.linkedin.com/in/kekeli-lumor-aa16542a3/)](#) · [Email]([#](https://www.linkedin.com/in/kekeli-lumor-aa16542a3/)) 
+[[LinkedIn](https://www.linkedin.com/in/kekeli-lumor-aa16542a3/)] · [[Email](https://www.linkedin.com/in/kekeli-lumor-aa16542a3/)] 
