@@ -22,4 +22,4 @@ A custom 8-bit ISA: 4 instruction formats, 8 registers, 4-bit flags. Documented 
 [→ repo](https://github.com/Kekeli-Lumor/8bit-CPU)
 
 ## Connect
-[[LinkedIn](https://www.linkedin.com/in/kekeli-lumor-aa16542a3/)] · [[Email](https://www.linkedin.com/in/kekeli-lumor-aa16542a3/)] 
+[[LinkedIn](https://www.linkedin.com/in/kekeli-lumor-aa16542a3/)] · [[Email](kekelilumor@gmail.com)] 
