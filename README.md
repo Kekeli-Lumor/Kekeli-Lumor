@@ -22,4 +22,4 @@ I'm passionate about hardware and software engineering, particularly computer ar
 [→ repo](https://github.com/Kekeli-Lumor/8bit-CPU)
 
 ## Connect
-[[LinkedIn](https://www.linkedin.com/in/kekeli-lumor-aa16542a3/)](#) · [kekelilumor@gmail.com](#) 
+[[LinkedIn](https://www.linkedin.com/in/kekeli-lumor-aa16542a3/)](#) · [Email]([#](https://www.linkedin.com/in/kekeli-lumor-aa16542a3/)) 
