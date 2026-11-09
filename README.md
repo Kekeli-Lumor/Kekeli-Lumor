@@ -5,7 +5,7 @@ EEE undergraduate @ Imperial College London
 
 I'm driven by curiosity about how computers actually work, from logic gates up to the instructions running on top of them.
 
-I'm passionate about hardware and software engineering, particularly computer architecture, FPGA/RTL design, and low-level systems. I'd rather understand something deeply enough to build it from scratch than just use it — which is why I'm currently designing a custom 8-bit CPU end-to-end: instruction set architecture, a C++ emulator, and a SystemVerilog/FPGA hardware port.
+I'm passionate about hardware and software engineering, particularly computer architecture, FPGA/RTL design, and low-level systems. I'd rather understand something deeply enough to build it from scratch than just use it, which is why I'm currently designing a custom 8-bit CPU end-to-end: instruction set architecture, a C++ emulator, and a SystemVerilog/FPGA hardware port.
 
 **Currently focused on:** computer architecture, FPGA/SystemVerilog, systems programming.
 
@@ -17,7 +17,7 @@ I'm passionate about hardware and software engineering, particularly computer ar
 ## Featured Project
 
 ### 8-bit CPU: Emulator → FPGA
-A custom 8-bit ISA: 4 instruction formats, 8 registers, 4-bit flags. Documented design decisions, each justified against a fixed bit budget and three target programs (Fibonacci, factorial, bubble sort) rather than copied from an existing architecture. Implemented first as a C++ emulator, currently porting a subset to SystemVerilog for FPGA deployment.
+A custom 8-bit ISA: 4 instruction formats, 8 registers, 4-bit flags. Documented design decisions, each justified against a fixed bit budget and three target programs (Fibonacci, factorial, bubble sort) rather than copied from an existing architecture. Implemented first as a C++ emulator, then ported a subset to SystemVerilog for FPGA deployment.
 
 [→ repo](https://github.com/Kekeli-Lumor/8bit-CPU)
 
